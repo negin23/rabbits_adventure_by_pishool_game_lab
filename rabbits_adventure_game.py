@@ -47,7 +47,7 @@ class Game:
         self.player_stand_rect = self.player_stand.get_rect(center = (400,450))
 
         # Настройки смены дня и вечера
-        self.target_score = 30  # На каком счёте наступает полный вечер
+        self.target_score = 20  # На каком счёте наступает полный вечер
         self.evening_progress = 0.0  # Текущий прогресс от 0.0 (день) до 1.0 (вечер)
         self.evening_overlay = pygame.Surface((800, 600))
 
